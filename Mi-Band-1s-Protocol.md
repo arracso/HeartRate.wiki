@@ -20,8 +20,8 @@ BATTERY        | 0x002c | FF0C | READ & NOTIFY
 TEST           | 0x002f | FF0D | READ & WRITE
 SENSOR_DATA    | 0x0031 | FF0E | READ, WRITE & NOTIFY
 PAIR           | 0x0034 | FF0F | READ & WRITE
-UNKONW1        | 0x0036 | FF10 | NOTIFY
-UNKONW2        | 0x0039 | FEC9 | READ
+UNKNOWN1       | 0x0036 | FF10 | NOTIFY
+UNKNOWN2       | 0x0039 | FEC9 | READ
 
  - **Descriptors**
 
@@ -33,7 +33,7 @@ ACTIVITY_DATA  | 0x0021 | 2902
 LE_PARAMS      | 0x0026 | 2902 
 BATTERY        | 0x002d | 2902
 SENSOR_DATA    | 0x0032 | 2902
-UNKONW1        | 0x0037 | 2902
+UNKNOWN1       | 0x0037 | 2902
       
 ## VIBRATION service
  - **UUID:** 1802
@@ -59,18 +59,41 @@ Characteristic | Handle | UUID
 NOTIFICATION   | 0x004c | 2902
 
 # UNKNOWN SERVICES
+## UNKNOWN1 service
+ - **UUID:** 1800
+ - **Characteristics:**
 
-    UNKNOWN1: 00001800-0000-1000-8000-00805f9b34fb
-        CHARACTERISTIC: 	00002a00-0000-1000-8000-00805f9b34fb - 0x0003 - READ
-        CHARACTERISTIC: 	00002a01-0000-1000-8000-00805f9b34fb - 0x0005 - READ
-        CHARACTERISTIC: 	00002a02-0000-1000-8000-00805f9b34fb - 0x0007 - READ & WRITE
-        CHARACTERISTIC: 	00002a04-0000-1000-8000-00805f9b34fb - 0x0009 - READ
+Name           | Handle | UUID | Properties
+---------------|:------:|:----:|---------------
+UNKNOWN1       | 0x0003 | 2A00 | READ
+UNKNOWN2       | 0x0005 | 2A01 | READ
+UNKNOWN3       | 0x0007 | 2A02 | READ & WRITE
+UNKNOWN4       | 0x0009 | 2A04 | READ
 
-    UNKNOWN2: 00001801-0000-1000-8000-00805f9b34fb
-        CHARACTERISTIC: 	00002a05-0000-1000-8000-00805f9b34fb - 0x000e - READ & INDICATE
-            DESCRIPTOR: 		00002902-0000-1000-8000-00805f9b34fb - 0x000f
+## UNKNOWN2 service
+ - **UUID:** 1801
+ - **Characteristics:**
 
-    UNKNOWN3: 0000fee1-0000-1000-8000-00805f9b34fb
+Name           | Handle | UUID | Properties
+---------------|:------:|:----:|---------------
+UNKNOWN1       | 0x000e | 2A05 | READ & INDICATE
+
+ - **Descriptors**
+
+Characteristic | Handle | UUID
+---------------|:------:|:----:
+UNKNOWN1       | 0x000f | 2902
+
+## UNKNOWN3 service
+ - **UUID:** FEE1
+ - **Characteristics:**
+
+Name           | Handle | UUID | Properties
+---------------|:------:|:----:|---------------
+UNKNOWN1       | 0x003c | FEDD | WRITE
+UNKNOWN1       | 0x003c | FEDD | WRITE
+UNKNOWN1       | 0x003c | FEDD | WRITE
+    
         CHARACTERISTIC: 	0000fedd-0000-1000-8000-00805f9b34fb - 0x003c - WRITE
         CHARACTERISTIC: 	0000fede-0000-1000-8000-00805f9b34fb - 0x003e - READ
         CHARACTERISTIC: 	0000fedf-0000-1000-8000-00805f9b34fb - 0x0040 - READ
