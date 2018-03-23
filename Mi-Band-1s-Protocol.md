@@ -1,5 +1,11 @@
+This page contains all the services, characteristics and descriptors of the Mi Band 1S.
+
+All UUIDs use a common pattern on BLE devices: `0000XXXX-0000-1000-8000-00805f9b34fb`
+
+***
 # MILI service
  - **UUID:** FEE0
+ - **Protocol:** [Link](https://github.com/arracso/HeartRate/wiki/Mi-Band-1s-Protocol)
  - **Characteristics:**
 
 Name           | Handle | UUID | Properties
@@ -33,7 +39,8 @@ LE_PARAMS      | 0x0026 | 2902
 BATTERY        | 0x002d | 2902
 SENSOR_DATA    | 0x0032 | 2902
 UNKNOWN1       | 0x0037 | 2902
-      
+
+*** 
 # VIBRATION service
  - **UUID:** 1802
  - **Characteristics:**
@@ -41,7 +48,8 @@ UNKNOWN1       | 0x0037 | 2902
 Name           | Handle | UUID | Properties
 ---------------|:------:|:----:|---------------
 VIBRATION      | 0x0051 | 2A06 | WRITE WITHOUT RESPONSE
-       
+      
+*** 
 # HEART RATE service
  - **UUID:** 180D
  - **Characteristics:**
@@ -57,6 +65,7 @@ Characteristic | Handle | UUID
 ---------------|:------:|:----:
 NOTIFICATION   | 0x004c | 2902
 
+***
 # UNKNOWN1 service
  - **UUID:** 1800
  - **Characteristics:**
@@ -68,6 +77,7 @@ UNKNOWN2       | 0x0005 | 2A01 | READ
 UNKNOWN3       | 0x0007 | 2A02 | READ & WRITE
 UNKNOWN4       | 0x0009 | 2A04 | READ
 
+***
 # UNKNOWN2 service
  - **UUID:** 1801
  - **Characteristics:**
@@ -82,6 +92,7 @@ Characteristic | Handle | UUID
 ---------------|:------:|:----:
 UNKNOWN1       | 0x000f | 2902
 
+***
 # UNKNOWN3 service
  - **UUID:** FEE1
  - **Characteristics:**
