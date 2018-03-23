@@ -1,5 +1,4 @@
-# SERVICES protocol
-## MILI service
+# MILI service
  - **UUID:** FEE0
  - **Characteristics:**
 
@@ -35,7 +34,7 @@ BATTERY        | 0x002d | 2902
 SENSOR_DATA    | 0x0032 | 2902
 UNKNOWN1       | 0x0037 | 2902
       
-## VIBRATION service
+# VIBRATION service
  - **UUID:** 1802
  - **Characteristics:**
 
@@ -43,7 +42,7 @@ Name           | Handle | UUID | Properties
 ---------------|:------:|:----:|---------------
 VIBRATION      | 0x0051 | 2A06 | WRITE WITHOUT RESPONSE
        
-## HEART RATE service
+# HEART RATE service
  - **UUID:** 180D
  - **Characteristics:**
 
@@ -58,8 +57,7 @@ Characteristic | Handle | UUID
 ---------------|:------:|:----:
 NOTIFICATION   | 0x004c | 2902
 
-# UNKNOWN SERVICES
-## UNKNOWN1 service
+# UNKNOWN1 service
  - **UUID:** 1800
  - **Characteristics:**
 
@@ -70,7 +68,7 @@ UNKNOWN2       | 0x0005 | 2A01 | READ
 UNKNOWN3       | 0x0007 | 2A02 | READ & WRITE
 UNKNOWN4       | 0x0009 | 2A04 | READ
 
-## UNKNOWN2 service
+# UNKNOWN2 service
  - **UUID:** 1801
  - **Characteristics:**
 
@@ -84,20 +82,16 @@ Characteristic | Handle | UUID
 ---------------|:------:|:----:
 UNKNOWN1       | 0x000f | 2902
 
-## UNKNOWN3 service
+# UNKNOWN3 service
  - **UUID:** FEE1
  - **Characteristics:**
 
 Name           | Handle | UUID | Properties
 ---------------|:------:|:----:|---------------
 UNKNOWN1       | 0x003c | FEDD | WRITE
-UNKNOWN1       | 0x003c | FEDD | WRITE
-UNKNOWN1       | 0x003c | FEDD | WRITE
-    
-        CHARACTERISTIC: 	0000fedd-0000-1000-8000-00805f9b34fb - 0x003c - WRITE
-        CHARACTERISTIC: 	0000fede-0000-1000-8000-00805f9b34fb - 0x003e - READ
-        CHARACTERISTIC: 	0000fedf-0000-1000-8000-00805f9b34fb - 0x0040 - READ
-        CHARACTERISTIC: 	0000fed0-0000-1000-8000-00805f9b34fb - 0x0042 - WRITE
-        CHARACTERISTIC: 	0000fed1-0000-1000-8000-00805f9b34fb - 0x0044 - WRITE
-        CHARACTERISTIC: 	0000fed2-0000-1000-8000-00805f9b34fb - 0x0046 - READ
-        CHARACTERISTIC: 	0000fed3-0000-1000-8000-00805f9b34fb - 0x0048 - WRITE
+UNKNOWN2       | 0x003e | FEDE | READ
+UNKNOWN3       | 0x0040 | FEDF | READ
+UNKNOWN4       | 0x0042 | FED0 | WRITE
+UNKNOWN5       | 0x0044 | FED1 | WRITE
+UNKNOWN6       | 0x0046 | FED2 | READ
+UNKNOWN7       | 0x0048 | FED3 | WRITE
