@@ -5,7 +5,7 @@ All UUIDs use a common pattern on BLE devices: `0000XXXX-0000-1000-8000-00805f9b
 ***
 # MILI service
  - **UUID:** FEE0
- - **Protocol:** [Link](https://github.com/arracso/HeartRate/wiki/MILI-Service)
+ - **Protocol:** [Link](https://github.com/arracso/HeartRate/wiki/MILI-Service-PROTOCOL)
  - **Characteristics:**
 
 Name           | Handle | UUID | Properties
@@ -43,6 +43,7 @@ UNKNOWN1       | 0x0037 | 2902
 *** 
 # VIBRATION service
  - **UUID:** 1802
+ - **Protocol:** [Link](https://github.com/arracso/HeartRate/wiki/Vibration-Service-PROTOCOL)
  - **Characteristics:**
 
 Name           | Handle | UUID | Properties
@@ -52,6 +53,7 @@ VIBRATION      | 0x0051 | 2A06 | WRITE WITHOUT RESPONSE
 *** 
 # HEART RATE service
  - **UUID:** 180D
+ - **Protocol:** [Link](https://github.com/arracso/HeartRate/wiki/Heart-Rate-Service-PROTOCOL)
  - **Characteristics:**
 
 Name           | Handle | UUID | Properties
