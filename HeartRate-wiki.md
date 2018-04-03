@@ -1,4 +1,3 @@
-# HeartRate #
 ## Android Sdk
 
 - Min: 21
