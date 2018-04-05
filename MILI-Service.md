@@ -24,7 +24,7 @@ PAIR           | 0x0034 | FF0F | READ & WRITE
 UNKNOWN1       | 0x0036 | FF10 | NOTIFY
 UNKNOWN2       | 0x0039 | FEC9 | READ
 
-## DESCRIPTORS
+# DESCRIPTORS
 
 Characteristic | Handle | UUID
 ---------------|:------:|:----:
@@ -38,6 +38,15 @@ UNKNOWN1       | 0x0037 | 2902
 
 # PROTOCOL
 ## DEVICE_INFO
+
+Read 16 bytes:
+
+ - Byte[0-3] --> device ID
+ - Byte[4-7] --> profile version
+ - Byte[8-9] --> feature
+ - Byte[10-11] --> appearance
+ - Byte[12-13] --> hardware version
+ - Byte[14-15] --> firmware version
 
 
 
