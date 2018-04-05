@@ -5,7 +5,7 @@ All UUIDs use a common pattern on BLE devices: `0000XXXX-0000-1000-8000-00805f9b
 ***
 # MILI service
  - **UUID:** FEE0
- - **Protocol:** [Link](https://github.com/arracso/HeartRate/wiki/MILI-Service#PROTOCOL)
+ - **Protocol:** [Link](https://github.com/arracso/HeartRate/wiki/MILI-Service#protocol)
  - **Characteristics:**
 
 Name           | Handle | UUID | Properties
