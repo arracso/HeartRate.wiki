@@ -1,6 +1,6 @@
 This page give a short explanation of the MILI service protocol.
 
-You can see a list of all characteristics and descriptors of the service [here](https://github.com/arracso/HeartRate/wiki/Mi-Band-1S#mili-service).
+You can see a list of all characteristics and descriptors of Mi Band [here](https://github.com/arracso/HeartRate/wiki/Mi-Band-1S).
 
 # CHARACTERISTICS
 
@@ -23,6 +23,18 @@ SENSOR_DATA    | 0x0031 | FF0E | READ, WRITE & NOTIFY
 PAIR           | 0x0034 | FF0F | READ & WRITE
 UNKNOWN1       | 0x0036 | FF10 | NOTIFY
 UNKNOWN2       | 0x0039 | FEC9 | READ
+
+## DESCRIPTORS
+
+Characteristic | Handle | UUID
+---------------|:------:|:----:
+NOTIFICATION   | 0x0017 | 2902
+REALTIME_STEPS | 0x001e | 2902
+ACTIVITY_DATA  | 0x0021 | 2902
+LE_PARAMS      | 0x0026 | 2902 
+BATTERY        | 0x002d | 2902
+SENSOR_DATA    | 0x0032 | 2902
+UNKNOWN1       | 0x0037 | 2902
 
 # PROTOCOL
 ## DEVICE_INFO
